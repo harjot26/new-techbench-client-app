@@ -1,0 +1,24 @@
+{
+  "hiringManagers": [
+    {
+      "id": 1,
+      "name": "Aakesh",
+      "email": "aakesh@thinsil.com"
+    },
+    {
+      "id": 2,
+      "name": "Debendu",
+      "email": "debendu@thinsil.com"
+    },
+    {
+      "id": 3,
+      "name": "Priya Sharma",
+      "email": "priya.sharma@thinsil.com"
+    },
+    {
+      "id": 4,
+      "name": "Rahul Kumar",
+      "email": "rahul.kumar@thinsil.com"
+    }
+  ]
+}

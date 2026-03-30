@@ -1,0 +1,58 @@
+{
+  "candidate": {
+    "id": "R#00056",
+    "name": "John Doe",
+    "profile_image": "https://via.placeholder.com/60",
+    "job_title": "Back-End Developer",
+    "hourly_rate": 150,
+    "verified": true,
+    "education": {
+      "degree": "BE, ECE",
+      "college_name": "Indian Institute of Technology (IIT), Jodhpur"
+    },
+    "experience": {
+      "total_years": 20,
+      "relevant_years": 12
+    },
+    "skills": {
+      "primary": "SQL Developer",
+      "technologies": ["SQL", "Postgre SQL", "My SQL"]
+    },
+    "projects": [
+      {
+        "id": 1,
+        "title": "Employee Payroll Management System",
+        "duration": "May 2013 - Feb 2016",
+        "tools": "VScode",
+        "client": "Thinsil",
+        "description": "Lorem ipsum dolor sit amet consectetur. Morbi facilisi egestas pharetra euismod. Aliquet vehicula scelerisque est ornare dolor tellus ligula erat. Augue luctus aliquam blandit arcu aliquam ultricies quis risuss"
+      },
+      {
+        "id": 2,
+        "title": "Healthcare Management Portal",
+        "duration": "Mar 2016 - Dec 2018",
+        "tools": "Android Studio",
+        "client": "MediCorp",
+        "description": "Comprehensive healthcare management system for patient records and appointments"
+      },
+      {
+        "id": 3,
+        "title": "E-commerce Platform",
+        "duration": "Jan 2019 - Aug 2021",
+        "tools": "React, Node.js",
+        "client": "ShopFast",
+        "description": "Full-stack e-commerce solution with payment gateway integration"
+      },
+      {
+        "id": 4,
+        "title": "Banking Dashboard",
+        "duration": "Sep 2021 - Present",
+        "tools": "Angular, .NET",
+        "client": "FinBank",
+        "description": "Real-time banking analytics and customer management dashboard"
+      }
+    ],
+    "interview_status": "scheduled",
+    "hiring_manager": "Aakesh"
+  }
+}

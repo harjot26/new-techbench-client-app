@@ -1,0 +1,267 @@
+{
+  "procurement_details": [
+    {
+      "id": "POC#000116",
+      "purchase_order_id": "123456789",
+      "total_resources": 2,
+      "rate_per_hour": {
+        "usd": 129,
+        "inr": 2341
+      },
+      "dates": {
+        "purchased_on": "04-02-2025",
+        "start_date": "04-02-2025",
+        "end_date": "24-12-2028"
+      },
+      "requested_by": "Aakesh",
+      "requested_on": "04-02-2025",
+      "departments": ["Testing", "Front-End Development", "HR", "Back End"],
+      "project_names": ["P#000985", "P#000231", "P#00123"],
+      "status": {
+        "procurement": {
+          "label": "Approved",
+          "value": "approved",
+          "bg_color": "#F0FDF4",
+          "text_color": "#166534"
+        },
+        "purchase_order": {
+          "label": "Rejected",
+          "value": "rejected",
+          "bg_color": "#FEF2F2",
+          "text_color": "#991B1B"
+        }
+      }
+    },
+
+    {
+      "id": "POC#000116",
+      "purchase_order_id": "123456789",
+      "total_resources": 2,
+      "rate_per_hour": {
+        "usd": 129,
+        "inr": 2341
+      },
+      "dates": {
+        "purchased_on": "04-02-2025",
+        "start_date": "04-02-2025",
+        "end_date": "24-12-2028"
+      },
+      "requested_by": "Aakesh",
+      "requested_on": "04-02-2025",
+      "departments": ["Testing", "Front-End Development", "HR", "Back End"],
+      "project_names": ["P#000985", "P#000231", "P#00123"],
+      "status": {
+        "procurement": {
+          "label": "Approved",
+          "value": "approved",
+          "bg_color": "#F0FDF4",
+          "text_color": "#166534"
+        },
+        "purchase_order": {
+          "label": "Rejected",
+          "value": "rejected",
+          "bg_color": "#FEF2F2",
+          "text_color": "#991B1B"
+        }
+      }
+    },
+
+    {
+      "id": "POC#000116",
+      "purchase_order_id": "123456789",
+      "total_resources": 2,
+      "rate_per_hour": {
+        "usd": 129,
+        "inr": 2341
+      },
+      "dates": {
+        "purchased_on": "04-02-2025",
+        "start_date": "04-02-2025",
+        "end_date": "24-12-2028"
+      },
+      "requested_by": "Aakesh",
+      "requested_on": "04-02-2025",
+      "departments": ["Testing", "Front-End Development", "HR", "Back End"],
+      "project_names": ["P#000985", "P#000231", "P#00123"],
+      "status": {
+        "procurement": {
+          "label": "Approved",
+          "value": "approved",
+          "bg_color": "#F0FDF4",
+          "text_color": "#166534"
+        },
+        "purchase_order": {
+          "label": "Rejected",
+          "value": "rejected",
+          "bg_color": "#FEF2F2",
+          "text_color": "#991B1B"
+        }
+      }
+    },
+
+    {
+      "id": "POC#000116",
+      "purchase_order_id": "123456789",
+      "total_resources": 2,
+      "rate_per_hour": {
+        "usd": 129,
+        "inr": 2341
+      },
+      "dates": {
+        "purchased_on": "04-02-2025",
+        "start_date": "04-02-2025",
+        "end_date": "24-12-2028"
+      },
+      "requested_by": "Aakesh",
+      "requested_on": "04-02-2025",
+      "departments": ["Testing", "Front-End Development", "HR", "Back End"],
+      "project_names": ["P#000985", "P#000231", "P#00123"],
+      "status": {
+        "procurement": {
+          "label": "Approved",
+          "value": "approved",
+          "bg_color": "#F0FDF4",
+          "text_color": "#166534"
+        },
+        "purchase_order": {
+          "label": "Rejected",
+          "value": "rejected",
+          "bg_color": "#FEF2F2",
+          "text_color": "#991B1B"
+        }
+      }
+    },
+
+    {
+      "id": "POC#000116",
+      "purchase_order_id": "123456789",
+      "total_resources": 2,
+      "rate_per_hour": {
+        "usd": 129,
+        "inr": 2341
+      },
+      "dates": {
+        "purchased_on": "04-02-2025",
+        "start_date": "04-02-2025",
+        "end_date": "24-12-2028"
+      },
+      "requested_by": "Aakesh",
+      "requested_on": "04-02-2025",
+      "departments": ["Testing", "Front-End Development", "HR", "Back End"],
+      "project_names": ["P#000985", "P#000231", "P#00123"],
+      "status": {
+        "procurement": {
+          "label": "Approved",
+          "value": "approved",
+          "bg_color": "#F0FDF4",
+          "text_color": "#166534"
+        },
+        "purchase_order": {
+          "label": "Rejected",
+          "value": "rejected",
+          "bg_color": "#FEF2F2",
+          "text_color": "#991B1B"
+        }
+      }
+    },
+
+    {
+      "id": "POC#000116",
+      "purchase_order_id": "123456789",
+      "total_resources": 2,
+      "rate_per_hour": {
+        "usd": 129,
+        "inr": 2341
+      },
+      "dates": {
+        "purchased_on": "04-02-2025",
+        "start_date": "04-02-2025",
+        "end_date": "24-12-2028"
+      },
+      "requested_by": "Aakesh",
+      "requested_on": "04-02-2025",
+      "departments": ["Testing", "Front-End Development", "HR", "Back End"],
+      "project_names": ["P#000985", "P#000231", "P#00123"],
+      "status": {
+        "procurement": {
+          "label": "Approved",
+          "value": "approved",
+          "bg_color": "#F0FDF4",
+          "text_color": "#166534"
+        },
+        "purchase_order": {
+          "label": "Rejected",
+          "value": "rejected",
+          "bg_color": "#FEF2F2",
+          "text_color": "#991B1B"
+        }
+      }
+    },
+
+    {
+      "id": "POC#000116",
+      "purchase_order_id": "123456789",
+      "total_resources": 2,
+      "rate_per_hour": {
+        "usd": 129,
+        "inr": 2341
+      },
+      "dates": {
+        "purchased_on": "04-02-2025",
+        "start_date": "04-02-2025",
+        "end_date": "24-12-2028"
+      },
+      "requested_by": "Aakesh",
+      "requested_on": "04-02-2025",
+      "departments": ["Testing", "Front-End Development", "HR", "Back End"],
+      "project_names": ["P#000985", "P#000231", "P#00123"],
+      "status": {
+        "procurement": {
+          "label": "Approved",
+          "value": "approved",
+          "bg_color": "#F0FDF4",
+          "text_color": "#166534"
+        },
+        "purchase_order": {
+          "label": "Rejected",
+          "value": "rejected",
+          "bg_color": "#FEF2F2",
+          "text_color": "#991B1B"
+        }
+      }
+    },
+
+    {
+      "id": "POC#000116",
+      "purchase_order_id": "123456789",
+      "total_resources": 2,
+      "rate_per_hour": {
+        "usd": 129,
+        "inr": 2341
+      },
+      "dates": {
+        "purchased_on": "04-02-2025",
+        "start_date": "04-02-2025",
+        "end_date": "24-12-2028"
+      },
+      "requested_by": "Aakesh",
+      "requested_on": "04-02-2025",
+      "departments": ["Testing", "Front-End Development", "HR", "Back End"],
+      "project_names": ["P#000985", "P#000231", "P#00123"],
+      "status": {
+        "procurement": {
+          "label": "Approved",
+          "value": "approved",
+          "bg_color": "#F0FDF4",
+          "text_color": "#166534"
+        },
+        "purchase_order": {
+          "label": "Rejected",
+          "value": "rejected",
+          "bg_color": "#FEF2F2",
+          "text_color": "#991B1B"
+        }
+      }
+    }
+  ]
+}
